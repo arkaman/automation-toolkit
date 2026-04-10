@@ -1,0 +1,7 @@
+[project]
+name = "autokit"
+version = "0.1.0"
+dependencies = ["typer"]
+
+[project.scripts]
+autokit = "autokit.cli:app"
