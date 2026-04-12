@@ -86,11 +86,5 @@ def merge_pdfs_folder(folder, output_file):
 
     typer.echo(f"Found {len(files)} PDF(s) in '{folder}'")
 
-    # Overwrite confirmation
-    if Path(output_file).exists():
-        if not typer.confirm(f"{output_file} already exists. Overwrite?"):
-            typer.echo("Aborted.")
-            return
-
     # Delegate to main function
     merge_pdfs(files, output_file)
