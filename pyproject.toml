@@ -1,7 +1,15 @@
 [project]
 name = "autokit"
 version = "0.1.0"
-dependencies = ["typer"]
+description = "A CLI toolkit for file automation and utilities"
+readme = "readme.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "typer",
+    "pypdf",
+    "rich"
+]
 
 [project.scripts]
 autokit = "autokit.cli:app"
